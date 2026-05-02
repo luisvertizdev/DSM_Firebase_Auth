@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "579507429353",
+    "project_id": "dsmauth-33ede",
+    "storage_bucket": "dsmauth-33ede.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579507429353:android:b327561b21b17898b83578",
+        "android_client_info": {
+          "package_name": "com.luisvertiz.dsm_firebase_auth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "579507429353-fjeqemj8siln7nb65el5lh53foabnj7m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.luisvertiz.dsm_firebase_auth",
+            "certificate_hash": "aedb7eabd553d207504c91175c44a177f510d7a8"
+          }
+        },
+        {
+          "client_id": "579507429353-f3rr80q3ce53njs10je57ilgpim6sj78.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxrWn1IS7O8RZ1XUd5wswRtW9KUemGa2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "579507429353-f3rr80q3ce53njs10je57ilgpim6sj78.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
